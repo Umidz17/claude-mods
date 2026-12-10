@@ -1,0 +1,1 @@
+{ "name": "limits-band", "version": "0.1.0", "description": "Kiritish ustida 5 soatlik va haftalik limitlar: foiz va qayta tiklanish vaqti", "types": "./types/index.d.ts" }

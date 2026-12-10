@@ -1,0 +1,8 @@
+{
+  "name": "umid-mods",
+  "owner": { "name": "Umidz17" },
+  "plugins": [
+    { "name": "limits-band", "source": "./limits-band", "description": "Kiritish ustida 5 soatlik va haftalik limitlar: foiz va qayta tiklanish vaqti" },
+    { "name": "warm-dark", "source": "./warm-dark", "description": "Iliq to'q kulrang tema, sof qora emas" }
+  ]
+}
