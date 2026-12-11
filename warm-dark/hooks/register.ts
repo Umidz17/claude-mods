@@ -2,21 +2,21 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// Tungi ko'k-kulrang fon, oppoq emas — xira kulrang shrift; urg'u — to'q sariq.
+// Ko'zga yengil: ko'k nursiz iliq qo'ng'ir-kulrang fon, yumshoq kontrast, bo'g'iq urg'ular.
 const { theme, problems } = makeColors({
-  label: 'Tungi ko\'k',
+  label: 'Ko\'zga yengil',
   only: 'dark',
-  roles: { accent: '#d97757', danger: '#e5534b', success: '#6aa84f', warning: '#e0a526', pro: '#9b7fd1' },
+  roles: { accent: '#c9805f', danger: '#cc6a62', success: '#7d9c64', warning: '#c9a24a', pro: '#9a88c0' },
   dark: {
     gray: {
       anchors: {
-        'surface-0': '#1f2430',
-        'surface-1': '#232937',
-        'surface-2': '#272d3b',
-        'surface-3': '#2b313f',
-        'text-primary': '#d3d7de',
-        'text-secondary': '#b0b6c0',
-        'text-muted': '#949ba7',
+        'surface-0': '#22201d',
+        'surface-1': '#262421',
+        'surface-2': '#2a2825',
+        'surface-3': '#2e2c28',
+        'text-primary': '#ddd5c4',
+        'text-secondary': '#bfb7a7',
+        'text-muted': '#a19b8d',
       },
     },
   },

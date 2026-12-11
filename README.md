@@ -1,7 +1,7 @@
 # Claude Code modlari
 
 - **limits-band** — xabar yozish maydoni ustida 5 soatlik va haftalik limitlar chizig'i: foiz, rang va qayta tiklanish vaqti.
-- **warm-dark** — iliq to'q kulrang tema (desktop va mobil ilovada).
+- **warm-dark** — ko'zga yengil iliq qo'ng'ir-kulrang tema: ko'k nursiz, yumshoq kontrast (desktop va mobil ilovada).
 
 ## O'rnatish
 
