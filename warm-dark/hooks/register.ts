@@ -2,21 +2,21 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// Skrinshotdagi kabi: iliq to'q kulrang (#1e1e1c), sof qora emas; urg'u — to'q sariq.
+// Tungi ko'k-kulrang fon, oppoq emas — xira kulrang shrift; urg'u — to'q sariq.
 const { theme, problems } = makeColors({
-  label: 'Iliq kulrang',
+  label: 'Tungi ko\'k',
   only: 'dark',
   roles: { accent: '#d97757', danger: '#e5534b', success: '#6aa84f', warning: '#e0a526', pro: '#9b7fd1' },
   dark: {
     gray: {
       anchors: {
-        'surface-0': '#1e1e1c',
-        'surface-1': '#242422',
-        'surface-2': '#292927',
-        'surface-3': '#2e2e2c',
-        'text-primary': '#ecebe6',
-        'text-secondary': '#c8c6be',
-        'text-muted': '#a3a199',
+        'surface-0': '#1f2430',
+        'surface-1': '#232937',
+        'surface-2': '#272d3b',
+        'surface-3': '#2b313f',
+        'text-primary': '#d3d7de',
+        'text-secondary': '#b0b6c0',
+        'text-muted': '#949ba7',
       },
     },
   },
