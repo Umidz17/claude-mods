@@ -2,21 +2,21 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// Tungi ko'k-kulrang fon, oppoq emas — xira kulrang shrift; urg'u — to'q sariq.
+// To'q ko'k (navy) fon, oppoq emas — xira kulrang shrift; urg'u — to'q sariq.
 const { theme, problems } = makeColors({
-  label: 'Tungi ko\'k',
+  label: 'To\'q ko\'k',
   only: 'dark',
   roles: { accent: '#d97757', danger: '#e5534b', success: '#6aa84f', warning: '#e0a526', pro: '#9b7fd1' },
   dark: {
     gray: {
       anchors: {
-        'surface-0': '#1f2430',
-        'surface-1': '#232937',
-        'surface-2': '#272d3b',
-        'surface-3': '#2b313f',
-        'text-primary': '#d3d7de',
-        'text-secondary': '#b0b6c0',
-        'text-muted': '#949ba7',
+        'surface-0': '#0f1b33',
+        'surface-1': '#132039',
+        'surface-2': '#17253f',
+        'surface-3': '#1b2b46',
+        'text-primary': '#d6dce8',
+        'text-secondary': '#aab6cc',
+        'text-muted': '#8493ad',
       },
     },
   },
