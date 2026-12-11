@@ -2,21 +2,20 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// Tungi ko'k-kulrang fon, oppoq emas — xira kulrang shrift; urg'u — to'q sariq.
+// Sepiya qog'oz: och iliq fon, to'q jigarrang shrift — kitob o'qigandek, ko'zni charchatmaydi.
 const { theme, problems } = makeColors({
-  label: 'Tungi ko\'k',
-  only: 'dark',
-  roles: { accent: '#d97757', danger: '#e5534b', success: '#6aa84f', warning: '#e0a526', pro: '#9b7fd1' },
-  dark: {
+  label: 'Sepiya qog\'oz',
+  only: 'light',
+  contrast: 'more',
+  roles: { accent: '#a64b26', danger: '#b23a2e', success: '#4f7a2e', warning: '#a86a12', pro: '#6b4d96' },
+  light: {
     gray: {
       anchors: {
-        'surface-0': '#1f2430',
-        'surface-1': '#232937',
-        'surface-2': '#272d3b',
-        'surface-3': '#2b313f',
-        'text-primary': '#d3d7de',
-        'text-secondary': '#b0b6c0',
-        'text-muted': '#949ba7',
+        'surface-0': '#f4ecd8',
+        'surface-2': '#f8f1e0',
+        'text-primary': '#3a2c1d',
+        'text-secondary': '#5f4b35',
+        'text-muted': '#7d6a52',
       },
     },
   },
