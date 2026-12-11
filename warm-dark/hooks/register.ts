@@ -2,7 +2,7 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// Skrinshotdagi kabi: iliq to'q kulrang (#1e1e1c), sof qora emas; urg'u — to'q sariq.
+// Ko'zga yumshoq: iliq qo'ng'ir-kulrang fon, oppoq emas — sutrang shrift (kontrast pastroq).
 const { theme, problems } = makeColors({
   label: 'Iliq kulrang',
   only: 'dark',
@@ -10,13 +10,13 @@ const { theme, problems } = makeColors({
   dark: {
     gray: {
       anchors: {
-        'surface-0': '#1e1e1c',
-        'surface-1': '#242422',
-        'surface-2': '#292927',
-        'surface-3': '#2e2e2c',
-        'text-primary': '#ecebe6',
-        'text-secondary': '#c8c6be',
-        'text-muted': '#a3a199',
+        'surface-0': '#22211e',
+        'surface-1': '#262522',
+        'surface-2': '#2a2926',
+        'surface-3': '#2e2d29',
+        'text-primary': '#ddd6c8',
+        'text-secondary': '#bfb8aa',
+        'text-muted': '#a39d90',
       },
     },
   },
