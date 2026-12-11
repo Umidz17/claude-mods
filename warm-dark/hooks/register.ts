@@ -2,21 +2,21 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// To'q ko'k (navy) fon, oppoq emas — xira kulrang shrift; urg'u — to'q sariq.
+// Iliq to'q kulrang fon, ko'zni charchatmaydigan xiraroq shrift; urg'u — to'q sariq.
 const { theme, problems } = makeColors({
-  label: 'To\'q ko\'k',
+  label: 'Iliq kulrang (yumshoq)',
   only: 'dark',
   roles: { accent: '#d97757', danger: '#e5534b', success: '#6aa84f', warning: '#e0a526', pro: '#9b7fd1' },
   dark: {
     gray: {
       anchors: {
-        'surface-0': '#0f1b33',
-        'surface-1': '#132039',
-        'surface-2': '#17253f',
-        'surface-3': '#1b2b46',
-        'text-primary': '#d6dce8',
-        'text-secondary': '#aab6cc',
-        'text-muted': '#8493ad',
+        'surface-0': '#201f1c',
+        'surface-1': '#262523',
+        'surface-2': '#2b2a27',
+        'surface-3': '#302f2c',
+        'text-primary': '#d6d3ca',
+        'text-secondary': '#b4b1a7',
+        'text-muted': '#8f8c83',
       },
     },
   },
